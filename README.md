@@ -20,7 +20,7 @@ I'm a self-taught developer. No CS degree — just discipline, curiosity, and
 code. I document what I learn and ship projects to prove it.
 
 ## 📫 Connect with me
-
+- LinkedIn: [https://www.linkedin.com/in/tanatswa-mutandwa-572385345/]
 - Email: Tanatswapatrickmutandwa@gmail.com
 - Phone No- 0712990222
 ⭐️ Thanks for visiting 
