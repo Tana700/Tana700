@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm [Tanatswa  Patrick Mutandwa] 👋
 
-<!--
-**Tana700/Tana700** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught software developer on a mission to become a backend engineer.
+I'm learning by building real projects and solving algorithm problems every day.
 
-Here are some ideas to get you started:
+## 🚀 What I'm working on
+- 🌱 Learning **Java** & **Spring Boot** for backend development
+- 🧠 Practicing **Data Structures & Algorithms** in **C++** (daily )
+- 🛠️ Building REST APIs, auth systems, and full-stack projects
+- 🎯 Goal: land my first software engineering role
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tech & Tools
+- **Languages:** Java, C++, SQL
+- **Backend:** Spring Boot, Spring Data JPA, Spring Security, REST APIs
+- **Databases:** PostgreSQL, MySQL
+- **Tools:** Git, GitHub, Maven, Docker, JUnit
+
+## 📈 My Journey
+I'm a self-taught developer. No CS degree — just discipline, curiosity, and
+code. I document what I learn and ship projects to prove it.
+
+## 📫 Connect with me
+
+- Email: Tanatswapatrickmutandwa@gmail.com
+- Phone No- 0712990222
+⭐️ Thanks for visiting 
